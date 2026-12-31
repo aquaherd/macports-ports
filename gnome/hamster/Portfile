@@ -32,6 +32,9 @@ set py_bin          ${prefix}/bin/python${py_ver}
 use_configure       yes
 waf.python_branch   ${py_ver}
 configure.post_args-delete --nocache
+configure.env-append \
+                    PYTHONDIR=${py_pkgd} \
+                    PYTHONARCHDIR=${py_pkgd}
 configure.args-append \
                     --skip-gsettings \
                     --skip-icon-cache-update
