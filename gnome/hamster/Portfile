@@ -19,9 +19,9 @@ long_description    Hamster is a time tracking application that helps you \
                     keep track of how you spend your time. It runs as a \
                     GTK 4 application with a D-Bus service backend.
 
-checksums           rmd160  19283f75844f8e42d6c468552e5d6930c9877860 \
-                    sha256  b352d8f3991bdf5ba41393a0dba6d32aafe07ae91b5385c8fb556b345582b875 \
-                    size    1145275
+checksums           rmd160  640df04f766eb2008e6059e6b59653033d3f308b \
+                    sha256  f8401194d4613d40b43be4993ef37b31183854b710eb286ed24b8af385c55fb3 \
+                    size    1152811
 
 set py_ver          3.14
 set py_ver_nodot    [string map {. {}} ${py_ver}]
